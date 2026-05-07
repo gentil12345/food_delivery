@@ -1,0 +1,121 @@
+.menu-page { padding-bottom: 60px; }
+
+.menu-hero {
+  background: linear-gradient(135deg, var(--primary), #e55a25);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  margin-bottom: 40px;
+}
+
+.menu-hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 10px; }
+.menu-hero p { font-size: 1.1rem; opacity: 0.9; }
+
+.menu-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 30px;
+  padding: 4px 4px 4px 16px;
+  box-shadow: var(--shadow);
+  min-width: 280px;
+}
+
+.search-icon { color: var(--gray); margin-right: 8px; }
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  background: transparent;
+}
+
+.search-bar button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.search-bar button:hover { background: var(--primary-dark); }
+
+.sort-select {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border-radius: 30px;
+  padding: 10px 16px;
+  box-shadow: var(--shadow);
+  color: var(--gray);
+}
+
+.sort-select select {
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  color: var(--secondary);
+  background: transparent;
+  cursor: pointer;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.cat-tab {
+  padding: 8px 20px;
+  border-radius: 25px;
+  border: 2px solid var(--light-gray);
+  background: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gray);
+  transition: var(--transition);
+}
+
+.cat-tab:hover, .cat-tab.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.results-count {
+  font-size: 0.9rem;
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.empty-state span { font-size: 4rem; display: block; margin-bottom: 15px; }
+.empty-state h3 { font-size: 1.3rem; color: var(--secondary); margin-bottom: 8px; }
+.empty-state p { color: var(--gray); }
+
+@media (max-width: 1024px) { .menu-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .menu-grid { grid-template-columns: 1fr; } }

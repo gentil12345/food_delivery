@@ -1,0 +1,54 @@
+.orders-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.status-filter {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 2px solid var(--light-gray);
+  background: white;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gray);
+  transition: var(--transition);
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+.status-select {
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: 2px solid var(--light-gray);
+  font-size: 0.8rem;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+  background: white;
+}
+
+.view-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: #e3f2fd;
+  color: var(--info);
+  border-radius: 8px;
+  transition: var(--transition);
+}
+
+.view-btn:hover { background: var(--info); color: white; }
